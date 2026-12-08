@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-08T02:00:14.202Z",
+  "slug": "azena",
+  "name": "Azena Motel",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Motels, hotels & B&Bs",
+    "niche": "motels, hotels & b&bs",
+    "group": "Food & hospitality"
+  },
+  "contact": {
+    "phone": "+6433668733",
+    "email": "info@azena.co.nz",
+    "address": "12 Cranford St, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/616193778241530",
+    "instagram": "https://instagram.com/azenamotel"
+  },
+  "about": {
+    "overview": "We take pride in offering exceptional accommodation options to ensure a memorable and comfortable stay for our valued guests.",
+    "services": [
+      "팝업레이어 알림",
+      "사이트 내 전체검색",
+      "Location"
+    ]
+  },
+  "before": {
+    "url": "http://www.azena.co.nz/",
+    "domain": "azena.co.nz",
+    "finalUrl": "http://www.azena.co.nz/",
+    "title": "| AZENA suites & apartments",
+    "pages": 4,
+    "score": 52,
+    "assessedAt": "2026-12-07T13:49:18.375Z",
+    "issues": [
+      {
+        "id": "no-https",
+        "title": "Not served over HTTPS",
+        "evidence": "Final URL is http://www.azena.co.nz/. Browsers label this site \"Not secure\"."
+      },
+      {
+        "id": "stale-copyright",
+        "title": "Looks out of date",
+        "evidence": "Footer copyright reads 2007, 19 years ago."
+      },
+      {
+        "id": "no-meta-desc",
+        "title": "No search description",
+        "evidence": "No meta description, so Google chooses random page text for search results."
+      },
+      {
+        "id": "img-alt",
+        "title": "Images missing descriptions",
+        "evidence": "6 of 7 images have no alt text (accessibility and SEO)."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/azena-motel/",
+    "repoUrl": "https://github.com/tova-studio/azena-motel",
+    "generator": "claude",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-08T02:00:14.203Z"
+  }
+}
